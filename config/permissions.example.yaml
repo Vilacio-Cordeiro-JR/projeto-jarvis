@@ -1,0 +1,17 @@
+# Copy to permissions.yaml for local use.
+# This file is a template and can be safely committed.
+
+allowed_apps:
+  - "notepad"
+  - "code"
+
+allowed_roots:
+  - "C:/Users/WINDOWS10"
+
+allowed_domains:
+  - "example.com"
+  - "openai.com"
+
+sensitive_actions:
+  - "files.delete"
+  - "system.shutdown"
